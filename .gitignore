@@ -1,0 +1,6 @@
+node_modules/
+
+# рабочие файлы сервера (создаются при запуске, не для репозитория)
+data.json
+users.json
+server.log
